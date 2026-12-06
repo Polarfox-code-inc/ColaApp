@@ -1,62 +1,61 @@
 {
   "version": 2,
-  "leafletId": "ep16264f89869cea",
-  "leafletUrl": "https://wasgau-dlog.1kcloud.com/ep16264f89869cea/",
-  "title": "WASGAU Prospekt ab 30.11.",
+  "leafletId": "ep1rP1V0",
+  "leafletUrl": "https://wasgau-dlog.1kcloud.com/ep1rP1V0/",
+  "title": "WASGAU Prospekt ab 07.12.",
   "leafletWindow": {
-    "from": "2026-11-30",
-    "to": "2026-12-05"
+    "from": "2026-12-07",
+    "to": "2026-12-12"
   },
   "colaPages": [
-    21,
-    28
+    23
   ],
   "candidates": [
     {
-      "page": 21,
-      "box": 5,
+      "page": 23,
+      "box": 3,
       "bbox": [
-        250.3,
-        391.4,
-        322.9,
-        432.8
+        22.7,
+        391.5,
+        81.8,
+        460.9
       ],
-      "text": "Coca-Cola1) verschiedene Sorten, Kiste mit je 12 x 1-l-MW-Flaschen, zzgl. 3.30 Pfand, 1-l-Preis 0.92, 1) koffeinhaltig",
-      "priceCents": 1099,
+      "text": "Coca Cola 1) oder Fanta und weitere Sorten versch. Sorten, je 2-l-PET-Flasche, zzgl. 0.25 Pfand, 1-l-Preis 0.85 1) koffeinhaltig",
+      "priceCents": 169,
       "pairing": "clean",
       "adjacentCents": [
-        129,
-        1099
+        169,
+        899
       ],
-      "unitPriceCents": 92,
-      "litres": 12,
-      "validFrom": "2026-11-30",
-      "validTo": "2026-12-05",
+      "unitPriceCents": 85,
+      "litres": 2,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12",
       "windowSource": "leaflet",
-      "verdict": "accept"
+      "verdict": "reject"
     },
     {
-      "page": 28,
-      "box": 42,
+      "page": 23,
+      "box": 4,
       "bbox": [
-        326,
-        97.8,
-        400.2,
-        151.2
+        175.7,
+        391.3,
+        254.2,
+        443.7
       ],
-      "text": "Coca Cola1), Fanta oder Mezzo Mix1) und weitere Sorten je 0,33-l-Dose, zzgl. 0.25 Pfand, 1-l-Preis 2.39 1)koffeinhaltig",
-      "priceCents": 79,
+      "text": "*Coca Cola1) oder *Coca Cola Zero 1) und weitere Sorten je 6 x 1-l-MW-Glasflaschen, zzgl. 2.40 Pfand, 1-l-Preis 1.50, 1)koffeinhaltig",
+      "priceCents": 899,
       "pairing": "clean",
       "adjacentCents": [
-        79,
-        199,
-        333
+        899,
+        169,
+        599
       ],
-      "unitPriceCents": 239,
-      "litres": 0.33,
-      "validFrom": "2026-12-03",
-      "validTo": "2026-12-05",
-      "windowSource": "page",
+      "unitPriceCents": 150,
+      "litres": 6,
+      "validFrom": "2026-12-07",
+      "validTo": "2026-12-12",
+      "windowSource": "leaflet",
       "verdict": "reject"
     }
   ]
