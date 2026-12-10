@@ -1,30 +1,30 @@
 {
-  "lastUpdated": "2026-12-09T17:47:23.709Z",
+  "lastUpdated": "2026-12-10T06:16:51.444Z",
   "stores": [
     {
       "store": "REWE",
       "status": "offer",
-      "lastUpdated": "2026-12-09T17:47:23.709Z"
+      "lastUpdated": "2026-12-10T06:16:51.444Z"
     },
     {
       "store": "Edeka",
       "status": "no_offer",
-      "lastUpdated": "2026-12-09T17:47:23.709Z"
+      "lastUpdated": "2026-12-10T06:16:51.444Z"
     },
     {
       "store": "Lidl",
       "status": "no_offer",
-      "lastUpdated": "2026-12-09T17:47:23.709Z"
+      "lastUpdated": "2026-12-10T06:16:51.444Z"
     },
     {
       "store": "Kaufland",
       "status": "no_offer",
-      "lastUpdated": "2026-12-09T17:47:23.709Z"
+      "lastUpdated": "2026-12-10T06:16:51.444Z"
     },
     {
       "store": "Wasgau",
       "status": "no_offer",
-      "lastUpdated": "2026-12-09T17:47:23.709Z"
+      "lastUpdated": "2026-12-10T06:16:51.444Z"
     }
   ]
 }
