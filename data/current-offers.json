@@ -1,21 +1,21 @@
 {
-  "lastUpdated": "2026-12-12T19:27:43.616Z",
+  "lastUpdated": "2026-12-13T06:28:06.723Z",
   "stores": [
     {
       "store": "REWE",
       "displayName": "REWE",
-      "status": "offer",
-      "needsReview": false,
-      "price": 1199,
-      "currency": "EUR",
-      "pricePerLitre": 100,
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12"
+      "status": "no_offer"
     },
     {
       "store": "Edeka",
       "displayName": "Edeka",
-      "status": "no_offer"
+      "status": "offer",
+      "needsReview": false,
+      "price": 999,
+      "currency": "EUR",
+      "pricePerLitre": 83,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19"
     },
     {
       "store": "Lidl",
@@ -30,7 +30,13 @@
     {
       "store": "Wasgau",
       "displayName": "Wasgau",
-      "status": "no_offer"
+      "status": "offer",
+      "needsReview": true,
+      "price": 1099,
+      "currency": "EUR",
+      "pricePerLitre": 92,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19"
     }
   ]
 }

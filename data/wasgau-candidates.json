@@ -1,60 +1,60 @@
 {
   "version": 2,
-  "leafletId": "ep1rP1V0",
-  "leafletUrl": "https://wasgau-dlog.1kcloud.com/ep1rP1V0/",
-  "title": "WASGAU Prospekt ab 07.12.",
+  "leafletId": "ep16264f89869cea",
+  "leafletUrl": "https://wasgau-dlog.1kcloud.com/ep16264f89869cea/",
+  "title": "WASGAU Prospekt ab 14.12.",
   "leafletWindow": {
-    "from": "2026-12-07",
-    "to": "2026-12-12"
+    "from": "2026-12-14",
+    "to": "2026-12-19"
   },
   "colaPages": [
+    1,
     23
   ],
   "candidates": [
     {
-      "page": 23,
-      "box": 3,
+      "page": 1,
+      "box": 33,
       "bbox": [
-        22.7,
-        391.5,
-        81.8,
-        460.9
+        327.4,
+        52.2,
+        395.8,
+        85.6
       ],
-      "text": "Coca Cola 1) oder Fanta und weitere Sorten versch. Sorten, je 2-l-PET-Flasche, zzgl. 0.25 Pfand, 1-l-Preis 0.85 1) koffeinhaltig",
-      "priceCents": 169,
-      "pairing": "clean",
+      "text": "Coca-Cola1) verschiedene Sorten, Kiste mit je 12 x 1-l-MW-Flaschen, zzgl. 3.30 Pfand,",
+      "priceCents": 1099,
+      "pairing": "ambiguous",
       "adjacentCents": [
-        169,
-        899
+        1099,
+        1099,
+        388
       ],
-      "unitPriceCents": 85,
-      "litres": 2,
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
-      "windowSource": "leaflet",
-      "verdict": "reject"
+      "unitPriceCents": null,
+      "litres": 12,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
+      "windowSource": "page",
+      "verdict": "accept"
     },
     {
       "page": 23,
-      "box": 4,
+      "box": 13,
       "bbox": [
-        175.7,
-        391.3,
-        254.2,
-        443.7
+        22.7,
+        391.2,
+        96.9,
+        444.7
       ],
-      "text": "*Coca Cola1) oder *Coca Cola Zero 1) und weitere Sorten je 6 x 1-l-MW-Glasflaschen, zzgl. 2.40 Pfand, 1-l-Preis 1.50, 1)koffeinhaltig",
-      "priceCents": 899,
+      "text": "Coca Cola1), Fanta oder Mezzo Mix1) und weitere Sorten je 0,33-l-Dose, zzgl. 0.25 Pfand, 1-l-Preis 2.39 1)koffeinhaltig",
+      "priceCents": 79,
       "pairing": "clean",
       "adjacentCents": [
-        899,
-        169,
-        599
+        79
       ],
-      "unitPriceCents": 150,
-      "litres": 6,
-      "validFrom": "2026-12-07",
-      "validTo": "2026-12-12",
+      "unitPriceCents": 239,
+      "litres": 0.33,
+      "validFrom": "2026-12-14",
+      "validTo": "2026-12-19",
       "windowSource": "leaflet",
       "verdict": "reject"
     }
