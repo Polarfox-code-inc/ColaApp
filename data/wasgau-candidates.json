@@ -1,60 +1,83 @@
 {
   "version": 2,
-  "leafletId": "ep16264f89869cea",
-  "leafletUrl": "https://wasgau-dlog.1kcloud.com/ep16264f89869cea/",
-  "title": "WASGAU Prospekt ab 14.12.",
+  "leafletId": "ep1rP1V0",
+  "leafletUrl": "https://wasgau-dlog.1kcloud.com/ep1rP1V0/",
+  "title": "WASGAU Prospekt ab 21.12.",
   "leafletWindow": {
-    "from": "2026-12-14",
-    "to": "2026-12-19"
+    "from": "2026-12-21",
+    "to": "2026-12-24"
   },
   "colaPages": [
-    1,
     23
   ],
   "candidates": [
     {
-      "page": 1,
-      "box": 33,
+      "page": 23,
+      "box": 12,
       "bbox": [
-        327.4,
-        52.2,
-        395.8,
-        85.6
+        178.9,
+        216.1,
+        257.2,
+        259.5
       ],
-      "text": "Coca-Cola1) verschiedene Sorten, Kiste mit je 12 x 1-l-MW-Flaschen, zzgl. 3.30 Pfand,",
-      "priceCents": 1099,
-      "pairing": "ambiguous",
+      "text": "Coca-Cola 1) Friendspack* 10 x 0,33-l-Dosen zzgl. 2.50 Pfand, 1-l-Preis 2.12, 1)koffeinhaltig",
+      "priceCents": 699,
+      "pairing": "clean",
       "adjacentCents": [
-        1099,
-        1099,
-        388
+        699,
+        159
       ],
-      "unitPriceCents": null,
-      "litres": 12,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-19",
-      "windowSource": "page",
-      "verdict": "accept"
+      "unitPriceCents": 212,
+      "litres": 3.3,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "windowSource": "leaflet",
+      "verdict": "reject"
     },
     {
       "page": 23,
-      "box": 13,
+      "box": 15,
       "bbox": [
         22.7,
-        391.2,
-        96.9,
-        444.7
+        43.9,
+        100.4,
+        96.3
       ],
-      "text": "Coca Cola1), Fanta oder Mezzo Mix1) und weitere Sorten je 0,33-l-Dose, zzgl. 0.25 Pfand, 1-l-Preis 2.39 1)koffeinhaltig",
-      "priceCents": 79,
+      "text": "*Coca Cola1) Fanta oder Mezzo Mix1) und weitere Sorten je 1,25-l-PET-Flasche, zzgl. 0.25 Pfand, 1-l-Preis 0.95 1)koffeinhaltig",
+      "priceCents": 119,
       "pairing": "clean",
       "adjacentCents": [
-        79
+        119,
+        479
       ],
-      "unitPriceCents": 239,
-      "litres": 0.33,
-      "validFrom": "2026-12-14",
-      "validTo": "2026-12-19",
+      "unitPriceCents": 95,
+      "litres": 1.25,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
+      "windowSource": "leaflet",
+      "verdict": "reject"
+    },
+    {
+      "page": 23,
+      "box": 17,
+      "bbox": [
+        176.6,
+        44.2,
+        254.5,
+        96.6
+      ],
+      "text": "Coca Cola* 1) oder Mezzo Mix* 1) und weitere Sorten je 6 x 0,33-l-MW-Glasflaschen, zzgl. 0.90 Pfand, 1-l-Preis 2.42 1)koffeinhaltig",
+      "priceCents": 479,
+      "pairing": "clean",
+      "adjacentCents": [
+        479,
+        119,
+        111
+      ],
+      "unitPriceCents": 242,
+      "litres": 1.98,
+      "validFrom": "2026-12-21",
+      "validTo": "2026-12-24",
       "windowSource": "leaflet",
       "verdict": "reject"
     }
