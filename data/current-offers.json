@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T22:14:56.521Z",
+  "lastUpdated": "2026-12-30T11:44:16.237Z",
   "stores": [
     {
       "store": "REWE",
@@ -19,13 +19,7 @@
     {
       "store": "Kaufland",
       "displayName": "Kaufland",
-      "status": "offer",
-      "needsReview": false,
-      "price": 999,
-      "currency": "EUR",
-      "pricePerLitre": 83,
-      "validFrom": "2026-12-28",
-      "validTo": "2027-01-02"
+      "status": "no_offer"
     },
     {
       "store": "Wasgau",
